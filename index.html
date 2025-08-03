@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Google Fonts -->
+    <link rel="stylesheet" href="https://fonts.google.com/specimen/Karla" />
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Frontend mentor - Contact Form</title>
+  </head>
+  <body>
+    <!-- Start Contact Form -->
+    <div class="container">
+      <h2>Contact Us</h2>
+      <form>
+        <div class="row">
+          <div class="form-group">
+            <label for="firstName">First Name <span>*</span></label>
+            <input type="text" id="firstName" />
+            <span class="error"></span>
+          </div>
+          <div class="form-group">
+            <label for="lastName">Last Name <span>*</span></label>
+            <input type="text" id="lastName" /><span class="error"></span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address <span>*</span></label>
+          <input type="email" id="email" /><span class="error"></span>
+        </div>
+        <div class="form-group">
+          <label for="query">Query Type <span>*</span></label>
+          <div class="row">
+            <label>
+              <input type="radio" name="type" value="general" />
+              <span>General Enquiry</span>
+            </label>
+            <label>
+              <input type="radio" name="type" value="support" />
+              <span>Support Request</span> </label
+            ><span class="error"></span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="message">Message <span>*</span></label>
+          <!-- <input type="text" id="message" /> -->
+          <textarea name="" id="message"></textarea><span class="error"></span>
+        </div>
+        <div class="form-group">
+          <label>
+            <input type="checkbox" />
+            I Consent tot being contacted by the team
+          </label>
+          <span class="error"></span>
+        </div>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+    <!-- End Contact Form -->
+    <script src="./js/main.js"></script>
+  </body>
+</html>

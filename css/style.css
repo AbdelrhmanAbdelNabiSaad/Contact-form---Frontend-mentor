@@ -1,0 +1,139 @@
+/* Start Globel Rules */
+* {
+  padding: 0;
+  margin: 0;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+:root {
+  --color-lighter: hsl(148, 38%, 91%);
+  --color-green: hsl(169, 82%, 27%);
+  --color-red: hsl(0, 66%, 54%);
+  --color-white: hsl(0, 0%, 100%);
+  --color-gray-500: hsl(186, 15%, 59%);
+  --color-gray-900: hsl(187, 24%, 22%);
+}
+body {
+  background-color: var(--color-lighter);
+  font-family: "Karla", sans-serif;
+}
+/* End Global Rules */
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: var(--color-white);
+    padding: 20px;
+    border-radius: 20px;
+}
+.container h2 {
+    color: var(--color-gray-500);
+    font-size: 20px;
+    font-weight: bold;
+}
+.container form {
+    width: 100%;
+    margin-top: 10px;
+}
+.container form .row {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 10px;
+}
+@media(max-width: 767px) {
+    .container form .row {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+    }
+}
+.container form .form-group {
+    margin: 15px 0;
+}
+.container form .form-group label {
+    display: block;
+    color: var(--color-gray-500);
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+.container form .form-group input[type='text'], 
+.container form .form-group input[type='email'],
+.container form .form-group textarea {
+    width: 100%;
+    max-width: 100%;
+    padding: 12px;
+    border: 1px solid var(--color-gray-500);
+    border-radius: 10px;
+    outline: none;
+    cursor: pointer;
+}
+.container form .form-group textarea {
+    height: 80px;
+}
+.container form .form-group input[type='text']:focus,
+.container form .form-group input[type='email']:focus {
+    border-color: var(--color-green);
+}
+.container form .form-group .row label {
+    border: 1px solid var(--color-gray-500);
+    padding: 12px;
+    border-radius: 10px;
+    position: relative;
+    padding-left: 30px;
+}
+.container form .form-group .row label.selected {
+    background-color: var(--color-lighter);
+    border-color: var(--color-green);
+}
+.container form .form-group .row label input[type='radio'] {
+    -webkit-appearance: none;
+    appearance: none;
+    display: none;
+}
+.container form .form-group .row label span::before {
+    content: '';
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    border: 1px solid var(--color-gray-500);
+    border-radius: 50%;
+    left: 7px;
+}
+.container form .form-group .row label span::after {
+    content: '';
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    left: 10px;
+    top: 15px;
+}
+.container form .form-group .row label input[type='radio']:checked+span::before {
+    border-color: var(--color-green);
+}
+.container form .form-group .row label input[type='radio']:checked+span::after {
+    background-color: var(--color-green);
+}
+.container form .form-group input[type='checkbox'] {
+    accent-color: var(--color-green);
+}
+.container form button {
+    padding: 12px;
+    width: 100%;
+    background-color: var(--color-green);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    border: none;
+    outline: none;
+}
+span.error {
+    color: var(--color-red);
+    font-size: 14px;
+    font-weight: normal;
+    display: block;
+    margin-top: 5px;
+}
